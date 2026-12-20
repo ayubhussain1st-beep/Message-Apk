@@ -1,0 +1,6 @@
+{
+  "name": "Message",
+  "description": "Clean green and white Material 3 default SMS and MMS messaging app with real telephony receivers, respond-via-message service, archive, trash, and multi-select chat threads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
